@@ -1,0 +1,78 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #4a4a8a;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 { margin: 0; }
+header nav a { color: white; text-decoration: none; margin: 0 1rem; }
+
+main {
+    padding: 1rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    align-items: center;
+}
+
+select, input, button {
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #5c5cba;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover { background-color: #4a4a8a; }
+
+#timetable-grid {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+#timetable-grid th, #timetable-grid td {
+    border: 1px solid #ddd;
+    padding: 0.8rem;
+    text-align: center;
+}
+
+#timetable-grid th { background-color: #e2e2f3; }
+
+.manage-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h2 { margin-top: 0; }
+.card form { display: flex; flex-direction: column; gap: 0.5rem; }
+.card ul { list-style: none; padding: 0; }
+.card ul li { background: #f9f9f9; padding: 0.5rem; border-radius: 4px; margin-top: 0.5rem; }

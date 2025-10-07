@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Data</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Manage Timetable Data</h1>
+        <nav>
+            <a href="/">View Timetable</a>
+        </nav>
+    </header>
+    <main class="manage-container">
+        <div class="card">
+            <h2>Teachers</h2>
+            <form id="teacher-form">
+                <input type="text" id="teacher-name" placeholder="Teacher Name" required>
+                <input type="number" id="teacher-hours" placeholder="Max Weekly Hours" required>
+                <button type="submit">Add Teacher</button>
+            </form>
+            <ul id="teachers-list"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Departments</h2>
+            <form id="department-form">
+                <input type="text" id="department-name" placeholder="Department Name" required>
+                <button type="submit">Add Department</button>
+            </form>
+            <ul id="departments-list"></ul>
+        </div>
+        
+        <div class="card">
+            <h2>Years</h2>
+            <form id="year-form">
+                <input type="text" id="year-name" placeholder="Year Name (e.g., 1st Year)" required>
+                <button type="submit">Add Year</button>
+            </form>
+            <ul id="years-list"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Divisions</h2>
+            <form id="division-form">
+                <input type="text" id="division-name" placeholder="Division Name (e.g., A)" required>
+                <select id="division-department" required><option>-- Select Department --</option></select>
+                <select id="division-year" required><option>-- Select Year --</option></select>
+                <button type="submit">Add Division</button>
+            </form>
+            <ul id="divisions-list"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Subjects</h2>
+            <form id="subject-form">
+                <input type="text" id="subject-name" placeholder="Subject Name" required>
+                <input type="text" id="subject-code" placeholder="Subject Code" required>
+                <select id="subject-department" required><option>-- Select Department --</option></select>
+                <select id="subject-year" required><option>-- Select Year --</option></select>
+                <button type="submit">Add Subject</button>
+            </form>
+            <ul id="subjects-list"></ul>
+        </div>
+    </main>
+    <script src="js/api.js"></script>
+    <script src="js/manage.js"></script>
+</body>
+</html>
